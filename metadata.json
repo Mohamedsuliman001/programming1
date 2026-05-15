@@ -1,0 +1,6 @@
+{
+  "name": "اختبار شامل في برمجة 1 - C++",
+  "description": "موقع ويب كامل واحترافي لاختبار مادة برمجة 1 بلغة C++، من إعداد المهندس محمد أبوغفة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
